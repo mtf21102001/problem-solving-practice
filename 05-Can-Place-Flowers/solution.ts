@@ -13,4 +13,4 @@ function canPlaceFlowers(flowerbed: number[], n: number): boolean {
 
 console.log(canPlaceFlowers([1, 0, 0, 0, 1], 1));
 
-export default canPlaceFlowers;
+module.exports = canPlaceFlowers;
